@@ -1,5 +1,16 @@
 window.PORTFOLIO_PROJECTS = [
   {
+    slug: "cyberunity",
+    name: "CyberUnity",
+    repo: "cyberunity",
+    description: "A published design for a planning desk that joins two cyber-range network exports, ranks high-risk paths, and shows how scores change after a patch. No live scanning and no exploit code. The planner application is not in the repository yet.",
+    category: "web",
+    tags: ["Cyber Range", "Exercise Planning", "Network Graph", "MIT"],
+    url: "https://github.com/mafzalkalwardev/cyberunity",
+    image: "assets/projects/cyberunity.png",
+    featured: false
+  },
+  {
     slug: "inkcadence",
     name: "Inkcadence",
     repo: "inkcadence",
