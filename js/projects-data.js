@@ -1,5 +1,16 @@
 window.PORTFOLIO_PROJECTS = [
   {
+    slug: "ptcl-dialer",
+    name: "PTCL Dialer",
+    repo: "ptcl-dialer",
+    description: "A Windows dialer that calls Pakistani numbers through the PTCL landline on the modem phone jack. C# WPF app with a simulated line, contact book, and no hosted site.",
+    category: "desktop",
+    tags: ["C#", ".NET", "WPF", "PTCL"],
+    url: "https://github.com/mafzalkalwardev/ptcl-dialer",
+    image: "assets/projects/ptcl-dialer.png",
+    featured: false
+  },
+  {
     slug: "cyberunity",
     name: "CyberUnity",
     repo: "cyberunity",
