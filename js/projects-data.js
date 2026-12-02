@@ -11,6 +11,17 @@ window.PORTFOLIO_PROJECTS = [
     featured: false
   },
   {
+    slug: "agent-line",
+    name: "Agent Line",
+    repo: "agent-line",
+    description: "A local calling desk for a Pakistani ecommerce brand. Agents share one Asterisk queue and answer from the browser, with a 10-SIM GSM gateway on the office LAN and no public homepage.",
+    category: "web",
+    tags: ["TypeScript", "Next.js", "Asterisk", "WebRTC"],
+    url: "https://github.com/mafzalkalwardev/agent-line",
+    image: "assets/projects/agent-line.png",
+    featured: false
+  },
+  {
     slug: "inkcadence",
     name: "Inkcadence",
     repo: "inkcadence",
